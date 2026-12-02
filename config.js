@@ -3,7 +3,7 @@
 // ============================================================
 
 window.ADVENT = {
-  title: "Adventskalender für Alina",
+  title: "Adventskalender für die Familie",
   subtitle: "Jeden Tag ein kleines Türchen 🎄",
   year: 2026,
 

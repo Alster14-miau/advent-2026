@@ -18,7 +18,7 @@ Bilder und Texte liegen nur verschlüsselt im Repo und werden im Browser mit dem
 1. Foto nach `private/photos/` legen
 2. In `private/content.mjs` eintragen, z. B. `5: { image: "prag.jpg", text: "Weißt du noch? 🥰", emoji: "🍪" }`
 3. `node build.mjs` verkleinert die Bilder (max. 1600 px, GIFs bleiben unverändert) und verschlüsselt alles nach `data/`
-4. Committen und pushen
+4. Committen und pushen: `git add -A` und dann `git commit -m "hier commit Beschreibung"` und dann `git push`
 
 Hinweis: `private/` existiert nur auf diesem Rechner, also am besten zusätzlich sichern.
 
