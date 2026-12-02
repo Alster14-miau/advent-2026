@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adventskalender</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700&family=Pacifico&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+
+  <header>
+    <h1 id="title"></h1>
+    <p id="subtitle"></p>
+  </header>
+
+  <form id="lock" hidden>
+    <div class="lock-icon">🔒</div>
+    <p class="lock-hint"></p>
+    <input type="password" placeholder="Passwort" autocomplete="current-password" required>
+    <button type="submit">Öffnen</button>
+    <p class="lock-error" role="alert"></p>
+  </form>
+
+  <main id="calendar" hidden></main>
+
+  <dialog id="viewer">
+    <button class="close" aria-label="Schließen">×</button>
+    <div class="viewer-day"></div>
+    <div class="viewer-content"></div>
+    <p class="viewer-text"></p>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+
+  <div id="theme-picker">
+    <div class="theme-options"></div>
+    <button id="theme-switch" aria-label="Theme auswählen" aria-expanded="false">🎨</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
